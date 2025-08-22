@@ -62,15 +62,15 @@ namespace Repository {
 
             // Cek apakah todolist dengan id tertentu ada di database
             $sql = "SELECT id FROM todolist WHERE id = ?";
-            $statement = $this->connection->prepare($sql);
-            $statement->execute([$number]);
+            $statement = $this->connection->prepare($sql); // koneksi 
+            $statement->execute([$number]); // excecute number yang akan di delete
 
             // jika record ditemukan
             if ($statement->fetch()) {
                 // Hapus todolist dari tabel berdasarkan id
                 $sql = "DELETE FROM todolist WHERE id = ?";
                 $statement = $this->connection->prepare($sql);
-                $statement->execute([$number]);
+                $statement->execute([$number]); // excecute number yang akan di delete
                 return true; // hapus berhasil
             } else {
                 // todolist tidak ada
