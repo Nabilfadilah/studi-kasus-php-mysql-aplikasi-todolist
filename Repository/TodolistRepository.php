@@ -78,10 +78,10 @@ namespace Repository {
             }
         }
 
-        // ambil semua record todolist 
+        // ambil semua data todolist 
         function findAll(): array
         {
-            // return $this->todolist;
+            // return $this->todolist
             // Query semua data id dan todo dari tabel todolist
             $sql = "SELECT id, todo FROM todolist";
             $statement = $this->connection->prepare($sql); // Persiapkan statement
