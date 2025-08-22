@@ -63,4 +63,5 @@ function testRemoveTodolist(): void
     echo $todolistService->removeTodolist(1) . PHP_EOL;
 }
 
-testAddTodolist();
+// testAddTodolist();
+testRemoveTodolist();
